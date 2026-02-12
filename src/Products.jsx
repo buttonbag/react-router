@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import { API, LIMIT } from './api';
+import { Link } from "react-router";
 
 export default function Products() {
   const [products, setProducts] = useState([]);
@@ -25,12 +26,14 @@ export default function Products() {
     <ul>
       {
         products.map((singleProduct) => {
-          console.log(singleProduct)
+          console.log(singleProduct) //!delete later
           return (
+            <Link to={"/products/" + singleProduct.id}>
             <li key={singleProduct.id} className="single-product">
               {singleProduct.title}
               <img src={singleProduct.images[0]} />
             </li>
+            </Link>
           )
         })
       }
