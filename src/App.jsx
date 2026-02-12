@@ -1,6 +1,21 @@
+import Account from "./Account"
+import Header from "./Header"
+import Login from "./Login"
+import Products from "./Products"
 
 function App() {
-  return <h1>hello</h1>
+  return (
+    <>
+    <Header />
+
+    <main>
+      <Products />
+      <Account />
+      <Login />
+
+    </main>
+    </>
+  )
 }
 
 export default App
