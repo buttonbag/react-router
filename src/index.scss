@@ -30,3 +30,25 @@ header {
     gap: 1rem;
   }
 }
+
+ul {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+  
+
+li.single-product {
+  display: flex;
+  flex-direction: column;
+
+  img {
+    width: 100px;
+    height: 100px;
+  }
+
+  &:hover {
+    border: 1px solid white;
+  }
+}
+}
