@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router"
-import { API } from "./api";
+import { API, ENDPOINT } from "./api";
 
 export default function ProductDetails() {
   const {productId} = useParams();
@@ -10,7 +10,7 @@ export default function ProductDetails() {
       const getProduct = async () => {
         try {
   
-          const response = await fetch(API + "/" + productId);
+          const response = await fetch(API + ENDPOINT + "/" + productId);
           const product = await response.json();
 
           setSingleProduct(product);

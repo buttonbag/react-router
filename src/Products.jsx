@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { API, LIMIT } from './api';
+import { API, ENDPOINT, LIMIT } from './api';
 import { Link } from "react-router";
 
 export default function Products() {
@@ -9,7 +9,7 @@ export default function Products() {
     const getProducts = async () => {
       try {
 
-        const response = await fetch(API + LIMIT);
+        const response = await fetch(API + ENDPOINT + LIMIT);
         const allProducts = await response.json();
         console.log(products);
         setProducts(allProducts);

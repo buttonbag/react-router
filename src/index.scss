@@ -56,3 +56,15 @@ li.single-product {
 .product-details {
   img {max-width: 600px;}
 }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 13rem;
+  margin: 0 auto;
+
+  button {
+    padding: 1rem;
+  }
+}
